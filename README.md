@@ -984,6 +984,12 @@ Finally, **Our Key Contributions** are as follows:
       <img src="https://img.shields.io/badge/arXiv-2024-red" alt="arXiv 2024">
     </a>
   </li>
+  <li>
+    <i><b>Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks</b></i>, Xiangyi Li et al. 
+    <a href="https://arxiv.org/pdf/2612.07814" target="_blank">
+      <img src="https://img.shields.io/badge/arXiv-2026-red" alt="arXiv 2026">
+    </a>
+  </li>
 </ul>
 
 ### Astronomy and Cosmology
